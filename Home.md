@@ -1,9 +1,8 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project Domum
+Manage power outlets by utilizing the GPIO pins of a Raspberry Pi.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
