@@ -1,5 +1,5 @@
 # Project Domum
-Manage power outlets by utilizing the GPIO pins of a Raspberry Pi.
+> Manage power outlets by utilizing the GPIO pins of a Raspberry Pi.
 
 ---
 
